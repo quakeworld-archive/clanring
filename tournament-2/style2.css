@@ -1,0 +1,2 @@
+body { max-width: 960px }
+.ticker { width: 250px; height: 150px; overflow-y: auto; font: bold 12px Helvetica, sans-serif }
